@@ -17,8 +17,6 @@
 <a href="https://www.credly.com/badges/002f75d7-ea68-468d-a759-a26f45c82d7e"><img src="https://images.credly.com/size/220x220/images/683783d8-eaac-4c37-a14d-11bd8a36321d/ccna_600.png" alt="CCNA" title="CCNA" height="80" /></a>
 </p>
 
----
-
 ## Links
 
 <a href="https://zenn.dev/naokisuzuki27"><img src="https://cdn.simpleicons.org/zenn" alt="Zenn" title="Zenn" height="40" /></a>
