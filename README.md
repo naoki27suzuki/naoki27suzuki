@@ -1,6 +1,6 @@
 ## Tech Stack
 
-<p><img src="https://skillicons.dev/icons?i=aws,gcp,azure,elasticsearch,terraform,ansible,docker,githubactions,py,fastapi,bash,postgres,mysql" /> <img src="https://go-skill-icons.vercel.app/api/icons?i=bigquery" alt="BigQuery" /> <img src="https://cdn.simpleicons.org/newrelic" alt="New Relic" height="40" /> <img src="https://cdn.simpleicons.org/trivy" alt="Trivy" height="40" /> <img src="https://cdn.simpleicons.org/renovate" alt="Renovate" height="40" /></p>
+<p><img src="https://skillicons.dev/icons?i=aws,gcp,azure,elasticsearch,terraform,ansible,docker,githubactions,py,fastapi,bash,postgres,mysql" /> <img src="https://cdn.simpleicons.org/newrelic" alt="New Relic" height="40" /> <img src="https://cdn.simpleicons.org/trivy" alt="Trivy" height="40" /> <img src="https://cdn.simpleicons.org/renovate" alt="Renovate" height="40" /></p>
 
 ## Certifications
 
