@@ -1,6 +1,23 @@
 ## Tech Stack
 
-<p><img src="https://skillicons.dev/icons?i=aws,gcp,azure,elasticsearch,terraform,ansible,docker,githubactions,py,fastapi,bash,postgres,mysql" /> <img src="https://cdn.simpleicons.org/newrelic" alt="New Relic" height="40" /> <img src="https://cdn.simpleicons.org/trivy" alt="Trivy" height="40" /> <img src="https://cdn.simpleicons.org/renovate" alt="Renovate" height="40" /></p>
+<p>
+<img src="https://skillicons.dev/icons?i=aws" alt="AWS" height="40" />
+<img src="https://skillicons.dev/icons?i=gcp" alt="Google Cloud" height="40" />
+<img src="https://skillicons.dev/icons?i=azure" alt="Azure" height="40" />
+<img src="https://skillicons.dev/icons?i=elasticsearch" alt="Elasticsearch" height="40" />
+<img src="https://skillicons.dev/icons?i=terraform" alt="Terraform" height="40" />
+<img src="https://skillicons.dev/icons?i=ansible" alt="Ansible" height="40" />
+<img src="https://skillicons.dev/icons?i=docker" alt="Docker" height="40" />
+<img src="https://skillicons.dev/icons?i=githubactions" alt="GitHub Actions" height="40" />
+<img src="https://skillicons.dev/icons?i=py" alt="Python" height="40" />
+<img src="https://skillicons.dev/icons?i=fastapi" alt="FastAPI" height="40" />
+<img src="https://skillicons.dev/icons?i=bash" alt="Bash" height="40" />
+<img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" height="40" />
+<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" height="40" />
+<img src="./icons/newrelic.svg" alt="New Relic" height="40" />
+<img src="./icons/trivy.svg" alt="Trivy" height="40" />
+<img src="./icons/renovate.svg" alt="Renovate" height="40" />
+</p>
 
 ## Certifications
 
